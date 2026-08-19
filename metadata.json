@@ -1,0 +1,7 @@
+{
+  "name": "Traiteur Délice Hajar | Traiteur Mariage & Événementiel",
+  "description": "Site vitrine haut de gamme pour Traiteur Délice Hajar, service traiteur marocain d'exception pour mariages, réceptions, baptêmes, anniversaires et événements privés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

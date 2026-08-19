@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5DE" />
+      <stop offset="35%" stop-color="#D4AF37" />
+      <stop offset="70%" stop-color="#AA7C11" />
+      <stop offset="100%" stop-color="#F3E3B6" />
+    </linearGradient>
+    <linearGradient id="burgundyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0D16" />
+      <stop offset="100%" stop-color="#190408" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="url(#burgundyGrad)" stroke="url(#goldGrad)" stroke-width="4" />
+  <text x="100" y="125" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-size="64" font-weight="bold" text-anchor="middle" fill="url(#goldGrad)" letter-spacing="2">DH</text>
+  <circle cx="100" cy="46" r="5" fill="url(#goldGrad)" />
+</svg>
